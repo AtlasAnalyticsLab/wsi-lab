@@ -1,4 +1,4 @@
-# WSI Lab
+# WSI-Lab
 
 [paper](https://openreview.net/forum?id=y5vMVs7QSp)
 
